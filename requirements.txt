@@ -1,0 +1,10 @@
+streamlit==1.35.0
+pandas==3.0.2
+duckdb==1.5.2
+plotly==5.22.0
+requests==2.32.3
+python-dateutil==2.9.0.post0
+python-dotenv
+groq
+google-generativeai
+PyPDF2
